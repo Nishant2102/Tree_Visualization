@@ -15,7 +15,7 @@ int main() {
     struct TreeNode* root1 = NULL;
     
     struct bnode* root2 = btree_create_node();
-    printf("\n1. AVL Tree\n2. Bianry Tree\n3. B-Tree\n");
+    printf("\n1. AVL Tree\n2. Binary Tree\n3. B-Tree\n");
     printf("Enter your choice: ");
     scanf("%d",&choice1);
     switch (choice1){

@@ -41,15 +41,13 @@ The B-Tree implementation includes functions for node creation, insertion, delet
 
 This project demonstrates a solid understanding of tree data structures and their implementation. With the suggested improvements, it can become more robust and user-friendly.
 
-### Instructions for Use
-1. **Clone the Repository**: Clone the repository containing the source code files.
-   ```bash
-   https://github.com/Nishant2102/Tree_Visualization.git
+## Build and run
 
-3. **Navigate to the Project Directory**: Use the `cd` command to navigate to the project directory.
+```bash
+git clone https://github.com/Nishant2102/Tree_Visualization.git
+cd Tree_Visualization
+gcc -std=c99 main.c -o trees -lm
+./trees
+```
 
-4. **Compile the Code**: Compile the main source code file using the `gcc` compiler.
-
-5. **Run the Program**: Execute the compiled program using the `./main` command.
-
-By providing these files and instructions, users can easily clone the repository, compile the code, and run the program in their Bash environment.
+Compile main.c alone. It includes the three implementation files directly. Choose 1 for AVL, 2 for a binary search tree or 3 for a B-tree.
